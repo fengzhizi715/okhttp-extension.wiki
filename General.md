@@ -89,4 +89,5 @@ val httpClient: HttpClient by lazy {
     }
 ```
 
-> 这里的 url 需要和 baseUrl 组成完成的 url。比如：http://localhost:8080/response-headers-queries
+> 这里的 url 需要和 baseUrl 组成完整的 url。比如：http://localhost:8080/response-headers-queries
+  当然，也可以使用 customUrl 替代 baseUrl + url 作为完整的 url
