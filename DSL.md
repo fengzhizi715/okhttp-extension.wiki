@@ -135,3 +135,51 @@ DSL 是`okhttp-extension`框架的特色。
 ## Declarative
 
 结合 DSL 使用声明式编程。
+
+像使用 Retrofit、Feign 一样，定义一个 ApiService
+
+```kotlin
+class ApiService(client: HttpClient) : AbstractHttpService(client) {
+
+    fun testGet(name: String) = get<Response> {
+        url = "/sayHi/$name"
+    }
+
+    fun testGetWithPath(path: Map<String, String>) = get<Response> {
+        url = "/sayHi/{name}"
+        pathParams = Params.from(path)
+    }
+
+    fun testGetWithHeader(headers: Map<String, String>) = get<Response> {
+        url = "/response-headers"
+        headersParams = Params.from(headers)
+    }
+
+    fun testGetWithHeaderAndQuery(headers: Map<String, String>, queries: Map<String,String>) = get<Response> {
+        url = "/response-headers-queries"
+        headersParams = Params.from(headers)
+        queriesParams = Params.from(queries)
+    }
+
+    fun testPost(body: Params) = post<Response> {
+        url = "/response-body"
+        bodyParams = body
+    }
+
+    fun testPostWithModel(model: RequestModel) = post<Response>{
+        url = "/response-body"
+        bodyModel = model
+    }
+
+    fun testPostWithJsonModel(model: RequestModel) = jsonPost<Response>{
+        url = "/response-body-with-model"
+        jsonModel = model
+    }
+
+    fun testPostWithResponseMapper(model: RequestModel) = jsonPost<ResponseData>{
+        url = "/response-body-with-model"
+        jsonModel = model
+        responseMapper = ResponseDataMapper::class
+    }
+}
+```
