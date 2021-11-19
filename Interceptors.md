@@ -2,7 +2,7 @@
 
 ## CurlLoggingInterceptor
 
-将网络请求转换成 curl 命令的拦截器
+将网络请求转换成 curl 命令的拦截器，便于后端同学调试排查问题。
 
 以下面的代码为例：
 
