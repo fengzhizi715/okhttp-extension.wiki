@@ -97,6 +97,8 @@ DSL 是`okhttp-extension`框架的特色。包含 HTTP Request 使用 DSL 进行
     }
 ```
 
+> 更多 post 相关的方法，欢迎使用者自行探索。
+
 ### put
 
 ```kotlin
