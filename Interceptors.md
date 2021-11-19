@@ -25,7 +25,7 @@
     }
 ```
 
-添加了 CurlLoggingInterceptor 之后，打印如下：
+添加了 CurlLoggingInterceptor 之后，打印结果如下：
 
 ```
 curl:
