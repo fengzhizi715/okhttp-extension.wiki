@@ -1,4 +1,8 @@
+DSL 是使用`okhttp-extension`框架的特色。
+
 ## HTTP Request
+
+使用 DSL 创建 HTTP Request 请求
 
 ### get
 
