@@ -46,6 +46,44 @@
     }
 ```
 
+```kotlin
+    httpClient.post{
+
+        url {
+            url = "/response-body"
+        }
+
+        body("application/json") {
+            json {
+                "key1" to "value1"
+                "key2" to "value2"
+                "key3" to "value3"
+            }
+        }
+    }.use {
+        println(it)
+    }
+```
+
+```kotlin
+    val file = File("/Users/tony/Downloads/xxx.png")
+
+    httpClient.post{
+
+        url {
+            url = "/upload"
+        }
+
+        multipartBody {
+            +part("file", file.name) {
+                file(file)
+            }
+        }
+    }.use {
+        println(it)
+    }
+```
+
 ### 
 
 
