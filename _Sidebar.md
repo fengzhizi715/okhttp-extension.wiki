@@ -17,7 +17,7 @@
   * delete
   * head
   * patch
-* Declarative
+* [Declarative](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#declarative)
 
 
 ## Interceptors
@@ -43,6 +43,11 @@
 * Spring Reactor
 
 ## Resilience4j
+
+## Integration
+
+* Retrofit
+* Feign
 
 ## Information
 
