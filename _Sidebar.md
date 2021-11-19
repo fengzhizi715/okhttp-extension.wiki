@@ -13,8 +13,8 @@
 * [HTTP Request](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#http-request)
   * [get](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#get)
   * [post](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#post)
-  * put
-  * delete
+  * [put](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#put)
+  * [delete](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#delete)
   * head
   * patch
 * [Declarative](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#declarative)
