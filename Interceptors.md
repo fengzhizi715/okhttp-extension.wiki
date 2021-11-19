@@ -36,6 +36,8 @@ curl:
 
 ## SigningInterceptor
 
+请求签名的拦截器，支持对 query 参数进行签名。
+
 ```kotlin
 const val TIME_STAMP = "timestamp"
 const val NONCE = "nonce"
