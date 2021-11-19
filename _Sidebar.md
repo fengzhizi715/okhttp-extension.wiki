@@ -22,7 +22,7 @@
 
 ## [Interceptors](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors)
 
-* CurlLoggingInterceptor
+* [CurlLoggingInterceptor](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors#curllogginginterceptor)
 * SigningInterceptor
 * TraceIdInterceptor
 * LoggingInterceptor
