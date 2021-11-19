@@ -32,7 +32,7 @@
 * Coroutines
 * Flow
 
-## WebSocket
+## [WebSocket](https://github.com/fengzhizi715/okhttp-extension/wiki/WebSocket)
 
 * Reconnect
 * ConnectStatusChangeListener
