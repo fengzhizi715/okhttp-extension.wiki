@@ -36,6 +36,39 @@ curl:
 
 ## SigningInterceptor
 
+```kotlin
+const val TIME_STAMP = "timestamp"
+const val NONCE = "nonce"
+const val SIGN = "sign"
+
+private val extraMap:MutableMap<String,String> = mutableMapOf<String,String>().apply {
+    this[TIME_STAMP] = System.currentTimeMillis().toString()
+    this[NONCE]  = UUID.randomUUID().toString()
+}
+
+private val signingInterceptor = SigningInterceptor(SIGN, extraMap, signer = {
+    val paramMap = TreeMap<String, String>()
+    val url = this.url
+
+    for (name in url.queryParameterNames) {
+        val value = url.queryParameterValues(name)[0]?:""
+        paramMap[name] = value
+    }
+
+    //增加公共参数
+    paramMap[TIME_STAMP] = extraMap[TIME_STAMP].toString()
+    paramMap[NONCE]  = extraMap[NONCE].toString()
+
+    //所有参数自然排序后拼接
+    var paramsStr = join("",paramMap.entries
+        .filter { it.key!= SIGN }
+        .map { entry -> String.format("%s", entry.value) })
+
+    //生成签名
+    sha256HMAC(updateAppSecret,paramsStr)
+})
+```
+
 ## TraceIdInterceptor
 
 ## LoggingInterceptor
