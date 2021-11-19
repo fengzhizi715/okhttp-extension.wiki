@@ -12,7 +12,7 @@
 
 * [HTTP Request](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#http-request)
   * [get](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#get)
-  * post
+  * [post](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#post)
   * put
   * delete
   * head
