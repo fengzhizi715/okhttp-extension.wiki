@@ -12,6 +12,7 @@
 * CurlLoggingInterceptor
 * SigningInterceptor
 * TraceIdInterceptor
+* LoggingInterceptor
 
 ## Coroutines
 
