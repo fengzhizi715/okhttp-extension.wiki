@@ -94,7 +94,38 @@ DSL 是`okhttp-extension`框架的特色。
 
 ### put
 
+```kotlin
+    httpClient.put{
+
+        url {
+            url = "/response-body"
+        }
+
+        header {
+            "key1" to "value1"
+            "key2" to "value2"
+        }
+
+        body("application/json") {
+            string("content")
+        }
+    }.use {
+        println(it)
+    }
+```
+
 ### delete
+
+```kotlin
+    httpClient.delete{
+
+        url {
+            url = "/users/tony"
+        }
+    }.use {
+        println(it)
+    }
+```
 
 ### head
 
