@@ -11,7 +11,7 @@
 ## [DSL](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL)
 
 * [HTTP Request](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#http-request)
-  * get
+  * [get](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#get)
   * post
   * put
   * delete
