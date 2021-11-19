@@ -3,7 +3,7 @@
 * [Introduction](https://github.com/fengzhizi715/okhttp-extension/wiki#okhttp-extension)
 * [Features](https://github.com/fengzhizi715/okhttp-extension/wiki#features)
 
-## General
+## [General](https://github.com/fengzhizi715/okhttp-extension/wiki/General)
 
 ## DSL
 
