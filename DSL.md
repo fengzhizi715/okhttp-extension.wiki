@@ -30,6 +30,8 @@ DSL 是`okhttp-extension`框架的特色。
 
 ### post
 
+基本的 post 请求如下：
+
 ```kotlin
     httpClient.post{
 
@@ -43,7 +45,10 @@ DSL 是`okhttp-extension`框架的特色。
         }
 
         body("application/json") {
-            string("content")
+            form {
+                "form1" to "value1"
+                "form2" to "value2"
+            }
         }
     }.use {
         println(it)
