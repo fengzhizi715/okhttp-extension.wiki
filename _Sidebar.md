@@ -34,7 +34,7 @@
 
 ## [WebSocket](https://github.com/fengzhizi715/okhttp-extension/wiki/WebSocket)
 
-* Reconnect
+* [Reconnect](https://github.com/fengzhizi715/okhttp-extension/wiki/WebSocket#reconnect)
 * ConnectStatusChangeListener
 
 ## Reactive
