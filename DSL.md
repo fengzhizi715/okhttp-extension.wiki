@@ -159,7 +159,7 @@ DSL 是`okhttp-extension`框架的特色。包含 HTTP Request 使用 DSL 进行
 
 ## Declarative
 
-像使用 Retrofit、Feign 一样，在配置完 httpClient 之后，需要定义一个 ApiService，它所包含的方法也是基于 DSL 的。例如：
+像使用 Retrofit、Feign 一样，在配置完 httpClient 之后，需要定义一个 ApiService 它用于声明所调用的接口。ApiService 所包含的方法也是基于 DSL 的。例如：
 
 ```kotlin
 class ApiService(client: HttpClient) : AbstractHttpService(client) {
