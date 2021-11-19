@@ -1,4 +1,4 @@
-DSL 是`okhttp-extension`框架的特色。
+DSL 是`okhttp-extension`框架的特色。包含 HTTP Request 使用 DSL 进行创建和声明式编程时使用 DSL。
 
 ## HTTP Request
 
