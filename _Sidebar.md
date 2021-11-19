@@ -7,6 +7,16 @@
 
 ## DSL
 
+* http request
+  * get
+  * post
+  * put
+  * delete
+  * head
+  * patch
+* Declarative
+
+
 ## Interceptors
 
 * CurlLoggingInterceptor
