@@ -198,7 +198,7 @@ val requestModel = RequestModel()
 apiService.testPostWithModel(requestModel).sync()
 ```
 
-当然也支持异步，会返回 CompletableFuture 对象
+当然也支持异步，会返回`CompletableFuture`对象
 
 ```kotlin
 val apiService by lazy {
@@ -208,3 +208,5 @@ val apiService by lazy {
 val requestModel = RequestModel()
 apiService.testPostWithModel(requestModel).async()
 ```
+
+借助于 Kotlin 扩展函数的特性，也支持返回 RxJava 的 Observable 等、Reactor 的 Flux/Mono、Kotlin Coroutines 的 Flow 等等
