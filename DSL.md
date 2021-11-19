@@ -134,6 +134,23 @@ DSL 是`okhttp-extension`框架的特色。包含 HTTP Request 使用 DSL 进行
 
 ### head
 
+```kotlin
+    httpClient.head{
+
+        url {
+            url = "/response-headers"
+        }
+
+        header {
+            "key1" to "value1"
+            "key2" to "value2"
+            "key3" to "value3"
+        }
+    }.use {
+        println(it)
+    }
+```
+
 ### patch
 
 ```kotlin
