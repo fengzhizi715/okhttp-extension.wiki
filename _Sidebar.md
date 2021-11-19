@@ -8,9 +8,9 @@
 * [Basic](https://github.com/fengzhizi715/okhttp-extension/wiki/General#basic)
 * [Config](https://github.com/fengzhizi715/okhttp-extension/wiki/General#config)
 
-## DSL
+## [DSL](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL)
 
-* HTTP request
+* [HTTP Request](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#http-request)
   * get
   * post
   * put
