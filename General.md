@@ -2,3 +2,8 @@
 
 # Basic
 
+```kotlin
+    "https://baidu.com".httpGet().use {
+        println(it)
+    }
+```
