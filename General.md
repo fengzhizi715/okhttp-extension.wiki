@@ -10,6 +10,8 @@
     }
 ```
 
+或者
+
 ```kotlin
     runBlocking {
         "https://baidu.com".asyncGet()
