@@ -46,6 +46,8 @@
     }
 ```
 
+支持 request body 为 json 字符串
+
 ```kotlin
     httpClient.post{
 
@@ -64,6 +66,8 @@
         println(it)
     }
 ```
+
+支持单个/多个文件的上传
 
 ```kotlin
     val file = File("/Users/tony/Downloads/xxx.png")
