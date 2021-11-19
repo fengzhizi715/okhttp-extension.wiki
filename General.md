@@ -24,7 +24,7 @@
 
 ## Config
 
-配置 OKHttp 相关的参数以及拦截器，后续可以使用 httpClient
+配置 OKHttp 相关的参数以及拦截器，例如：
 
 ```kotlin
 const val DEFAULT_CONN_TIMEOUT = 30
@@ -67,3 +67,26 @@ val httpClient: HttpClient by lazy {
         .build()
 }
 ```
+
+后续可以直接使用 httpClient
+
+```kotlin
+    httpClient.get{
+
+        url {
+            url = "/response-headers-queries"
+
+            "param1" to "value1"
+            "param2" to "value2"
+        }
+
+        header {
+            "key1" to "value1"
+            "key2" to "value2"
+        }
+    }.use {
+        println(it)
+    }
+```
+
+> 需要注意，这里的 url 需要和 baseUrl 组成完成的 url。
