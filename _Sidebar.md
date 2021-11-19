@@ -7,7 +7,7 @@
 
 ## DSL
 
-* http request
+* HTTP request
   * get
   * post
   * put
