@@ -24,6 +24,8 @@
 
 ## Config
 
+配置 OKHttp 相关的参数以及拦截器，后续可以使用 httpClient
+
 ```kotlin
 const val DEFAULT_CONN_TIMEOUT = 30
 
