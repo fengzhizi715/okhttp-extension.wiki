@@ -6,7 +6,7 @@
 ## [General](https://github.com/fengzhizi715/okhttp-extension/wiki/General)
 
 * [Basic](https://github.com/fengzhizi715/okhttp-extension/wiki/General#basic)
-* Config
+* [Config](https://github.com/fengzhizi715/okhttp-extension/wiki/General#config)
 
 ## DSL
 
