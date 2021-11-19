@@ -15,7 +15,7 @@
   * [post](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#post)
   * [put](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#put)
   * [delete](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#delete)
-  * head
+  * [head](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#head)
   * [patch](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#patch)
 * [Declarative](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#declarative)
 
