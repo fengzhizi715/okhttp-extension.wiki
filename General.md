@@ -89,4 +89,4 @@ val httpClient: HttpClient by lazy {
     }
 ```
 
-> 需要注意，这里的 url 需要和 baseUrl 组成完成的 url。
+> 这里的 url 需要和 baseUrl 组成完成的 url。比如：http://localhost:8080/response-headers-queries
