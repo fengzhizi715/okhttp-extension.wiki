@@ -74,3 +74,4 @@ private val signingInterceptor = SigningInterceptor(SIGN, extraMap, signer = {
 ## TraceIdInterceptor
 
 ## LoggingInterceptor
+可以使用我开发的[okhttp-logging-interceptor](https://github.com/fengzhizi715/okhttp-logging-interceptor)
