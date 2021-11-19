@@ -209,4 +209,4 @@ val requestModel = RequestModel()
 apiService.testPostWithModel(requestModel).async()
 ```
 
-借助于 Kotlin 扩展函数的特性，也支持返回 RxJava 的 Observable 等、Reactor 的 Flux/Mono、Kotlin Coroutines 的 Flow 等等
+借助于 Kotlin 扩展函数的特性，也支持返回 RxJava 的 Observable 对象等、Reactor 的 Flux/Mono 对象、Kotlin Coroutines 的 Flow 对象等等
