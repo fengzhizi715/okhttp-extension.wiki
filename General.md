@@ -13,13 +13,11 @@
 或者需要依赖协程
 
 ```kotlin
-    runBlocking {
-        "https://baidu.com".asyncGet()
-            .await()
-            .use {
-                println(it)
-        }
-    }
+   "https://baidu.com".asyncGet()
+       .await()
+       .use {
+           println(it)
+       }
 ```
 
 ## Config
