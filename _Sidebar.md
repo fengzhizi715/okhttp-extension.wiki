@@ -24,7 +24,7 @@
 
 * [CurlLoggingInterceptor](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors#curllogginginterceptor)
 * [SigningInterceptor](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors#signinginterceptor)
-* TraceIdInterceptor
+* [TraceIdInterceptor](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors#traceidinterceptor)
 * [LoggingInterceptor](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors#logginginterceptor)
 
 ## Coroutines
