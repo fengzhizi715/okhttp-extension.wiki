@@ -20,7 +20,7 @@
 * [Declarative](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL#declarative)
 
 
-## Interceptors
+## [Interceptors](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors)
 
 * CurlLoggingInterceptor
 * SigningInterceptor
