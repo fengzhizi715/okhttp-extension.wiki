@@ -44,7 +44,7 @@ DSL 是`okhttp-extension`框架的特色。
             "key2" to "value2"
         }
 
-        body("application/json") {
+        body {
             form {
                 "form1" to "value1"
                 "form2" to "value2"
