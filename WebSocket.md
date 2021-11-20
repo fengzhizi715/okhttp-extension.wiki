@@ -62,3 +62,13 @@ OKhttp 本身支持 WebSocket ，因此`okhttp-extension`对 WebSocket 做了一
         }
     },wsConfig = WSConfig())
 ```
+
+
+## ConnectStatusChangeListener
+
+```kotlin
+    ws?.onConnectStatusChangeListener = {
+        logger.info("${it.name}")
+        status = it
+    }
+```
