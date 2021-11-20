@@ -105,5 +105,22 @@ OAuth2Interceptor 会将 token 放入 http header 中，如果 token 过期，�
 
 ## JWTInterceptor
 
+需要实现`JWTProvider`接口
+
+```kotlin
+interface JWTProvider {
+
+    fun getJWTToken():String
+
+    /**
+     * 刷新token
+     * @return String?
+     */
+    fun refreshToken(): String?
+}
+```
+
+JWTInterceptor 会将 token 放入 http header 中，如果 token 过期，会调用 refreshToken() 方法进行刷新 token。
+
 ## LoggingInterceptor
 可以使用我开发的[okhttp-logging-interceptor](https://github.com/fengzhizi715/okhttp-logging-interceptor)将 http request、response 的数据格式化的输出。
