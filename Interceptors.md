@@ -101,6 +101,8 @@ interface OAuth2Provider {
 }
 ```
 
+OAuth2Interceptor 会将 token 放入 http header 中，如果 token 过期，会调用 refreshToken() 方法进行刷新 token。
+
 ## JWTInterceptor
 
 ## LoggingInterceptor
