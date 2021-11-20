@@ -7,6 +7,8 @@ OKhttp 本身支持 WebSocket ，因此`okhttp-extension`对 WebSocket 做了一
 
 在使用该包装类时，可以传入自己实现的 WebSocketListener 来监听 WebSocket 各个状态以及对消息的接收，该类也支持对 WebSocket 连接状态变化的监听、支持设置重连的次数和间隔。
 
+例如：
+
 ```kotlin
     // 支持重试的 WebSocket 客户端
     ws = httpClient.websocket("http://127.0.0.1:9876/ws",listener = object : WebSocketListener() {
@@ -65,6 +67,8 @@ OKhttp 本身支持 WebSocket ，因此`okhttp-extension`对 WebSocket 做了一
 
 
 ## onConnectStatusChangeListener
+
+ReconnectWebSocketWrapper 支持对 WebSocket 连接状态的监听，只要实现该方法即可。
 
 ```kotlin
     ws?.onConnectStatusChangeListener = {
