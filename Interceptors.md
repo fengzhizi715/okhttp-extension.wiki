@@ -84,5 +84,10 @@ interface TraceIdProvider {
 
 TraceIdInterceptor 会将 traceId 放入 http header 中。
 
+## OAuth2Interceptor
+
+
+## JWTInterceptor
+
 ## LoggingInterceptor
 可以使用我开发的[okhttp-logging-interceptor](https://github.com/fengzhizi715/okhttp-logging-interceptor)将 http request、response 的数据格式化的输出。
