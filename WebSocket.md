@@ -64,7 +64,7 @@ OKhttp 本身支持 WebSocket ，因此`okhttp-extension`对 WebSocket 做了一
 ```
 
 
-## ConnectStatusChangeListener
+## onConnectStatusChangeListener
 
 ```kotlin
     ws?.onConnectStatusChangeListener = {
