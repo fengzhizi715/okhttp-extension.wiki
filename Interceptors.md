@@ -73,7 +73,7 @@ private val signingInterceptor = SigningInterceptor(SIGN, extraMap, signer = {
 
 ## TraceIdInterceptor
 
-只需实现`TraceIdProvider`接口
+需要实现`TraceIdProvider`接口
 
 ```kotlin
 interface TraceIdProvider {
@@ -86,6 +86,20 @@ TraceIdInterceptor 会将 traceId 放入 http header 中。
 
 ## OAuth2Interceptor
 
+需要实现`OAuth2Provider`接口
+
+```kotlin
+interface OAuth2Provider {
+
+    fun getOauthToken():String
+
+    /**
+     * 刷新token
+     * @return String?
+     */
+    fun refreshToken(): String?
+}
+```
 
 ## JWTInterceptor
 
