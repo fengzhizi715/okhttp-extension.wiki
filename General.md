@@ -116,6 +116,6 @@ val httpClientWithAOP by lazy {
 }
 ```
 
-这样在进行 request、response 时，会分别打印"request start"和"response start"。因为在创建 request 之前，会处理所有的 RequestProcessor；在创建 response 之前，会用内部的 ResponseProcessingInterceptor 来处理 ResponseProcessor。
+这样在进行 request、response 时，会分别打印"request start"和"response start"。因为在创建 request 之前，会处理所有的 RequestProcessor；在响应 response 之前，也会用内部的 ResponseProcessingInterceptor 拦截器来处理 ResponseProcessor。
 
 > 可以多次创建 addRequestProcessor() 、addResponseProcessor() 方法。
