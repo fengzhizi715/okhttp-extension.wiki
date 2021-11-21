@@ -93,7 +93,9 @@ val httpClient: HttpClient by lazy {
 
 ## AOP
 
-针对所有 request、response 做一些类似 AOP 的行为。需要在构造 httpClient 时，调用 addRequestProcessor()、addResponseProcessor()
+针对所有 request、response 做一些类似 AOP 的行为。
+
+需要在构造 httpClient 时，调用 addRequestProcessor()、addResponseProcessor() 方法，例如：
 
 ```kotlin
 val httpClientWithAOP by lazy {
@@ -113,3 +115,7 @@ val httpClientWithAOP by lazy {
         .build()
 }
 ```
+
+这样在进行 request、response 时，会分别打印"request start"和"response start"。
+
+> 可以多次创建 addRequestProcessor() 、addResponseProcessor() 方法。
