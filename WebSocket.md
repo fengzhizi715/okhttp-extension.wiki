@@ -68,7 +68,7 @@ OKhttp 本身支持 WebSocket ，因此`okhttp-extension`对 WebSocket 做了一
 
 ## onConnectStatusChangeListener
 
-ReconnectWebSocketWrapper 支持对 WebSocket 连接状态的监听，只要实现该方法即可。
+ReconnectWebSocketWrapper 支持对 WebSocket 连接状态的监听，只要实现`onConnectStatusChangeListener`即可。
 
 ```kotlin
     ws?.onConnectStatusChangeListener = {
