@@ -93,6 +93,8 @@ val httpClient: HttpClient by lazy {
 
 ## AOP
 
+针对所有 request、response 做一些类似 AOP 的行为。需要在构造 httpClient 时，调用 addRequestProcessor()、addResponseProcessor()
+
 ```kotlin
 val httpClientWithAOP by lazy {
     HttpClientBuilder()
