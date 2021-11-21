@@ -6,6 +6,8 @@ DSL 是`okhttp-extension`框架的特色。包含使用 DSL 进行创建  HTTP R
 
 ### get
 
+最基本的 get 用法
+
 ```kotlin
     httpClient.get{
 
