@@ -2,7 +2,7 @@
 
 ## Basic
 
-无需任何配置即可直接使用，仅限于 Get 请求。
+无需任何配置(零配置)即可直接使用，仅限于 Get 请求。
 
 ```kotlin
     "https://baidu.com".httpGet().use {
