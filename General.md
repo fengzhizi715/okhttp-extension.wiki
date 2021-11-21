@@ -22,7 +22,7 @@
 
 ## Config
 
-配置 OKHttp 相关的参数以及拦截器，例如：
+配置 OkHttp 相关的参数以及拦截器，例如：
 
 ```kotlin
 const val DEFAULT_CONN_TIMEOUT = 30
