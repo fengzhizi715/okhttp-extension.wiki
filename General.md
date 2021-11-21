@@ -66,7 +66,7 @@ val httpClient: HttpClient by lazy {
 }
 ```
 
-后续可以直接使用 httpClient
+配置完之后，就可以直接使用 httpClient
 
 ```kotlin
     httpClient.get{
