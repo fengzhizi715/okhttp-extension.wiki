@@ -2,7 +2,7 @@
 
 ## Basic
 
-无需额外配置 OKHttp 即可直接使用，仅限于 Get 请求。
+无需额外配置 OkHttp 即可直接使用，仅限于 Get 请求。
 
 ```kotlin
     "https://baidu.com".httpGet().use {
