@@ -59,6 +59,8 @@ Coroutines 是 Kotlin 的特性，我们使用`okhttp-extension`也可以很好�
         }
 ```
 
-asyncGet\asyncPost\asyncPut\asyncDelete\asyncHead\asyncPatch 在`coroutines`模块中，都是 HttpClient 的扩展函数，会返回`Deferred<Response>`对象。
+asyncGet\asyncPost\asyncPut\asyncDelete\asyncHead\asyncPatch 函数在`coroutines`模块中，都是 HttpClient 的扩展函数，会返回`Deferred<Response>`对象。
+
+同样，他们也是基于 DSL 的。
 
 ## Flow
