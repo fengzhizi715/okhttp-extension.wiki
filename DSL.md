@@ -180,7 +180,7 @@ DSL 是`okhttp-extension`框架的特色。包含使用 DSL 创建各种 HTTP Re
 
 ## Declarative
 
-像使用 Retrofit、Feign 一样，在配置完 httpClient 之后，需要定义一个 ApiService 它用于声明所调用的接口。ApiService 所包含的方法也是基于 DSL 的。例如：
+像使用 Retrofit、Feign 一样，在配置完 httpClient 之后，需要定义一个 ApiService 它用于声明所调用的全部接口。ApiService 所包含的方法也是基于 DSL 的。例如：
 
 ```kotlin
 class ApiService(client: HttpClient) : AbstractHttpService(client) {
@@ -239,7 +239,7 @@ val requestModel = RequestModel()
 apiService.testPostWithModel(requestModel).sync()
 ```
 
-当然也支持异步，会返回`CompletableFuture`对象
+当然也支持异步，会返回`CompletableFuture`对象，例如：
 
 ```kotlin
 val apiService by lazy {
@@ -250,4 +250,4 @@ val requestModel = RequestModel()
 apiService.testPostWithModel(requestModel).async()
 ```
 
-借助于 Kotlin 扩展函数的特性，也支持返回 RxJava 的 Observable 对象等、Reactor 的 Flux/Mono 对象、Kotlin Coroutines 的 Flow 对象等等
+借助于 Kotlin `扩展函数`的特性，也支持返回 RxJava 的 Observable 对象等、Reactor 的 Flux/Mono 对象、Kotlin Coroutines 的 Flow 对象等等
