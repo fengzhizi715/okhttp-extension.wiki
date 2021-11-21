@@ -48,6 +48,9 @@
 
 ## Resilience4j
 
+* CircuitBreak
+* TimeLimite
+
 ## Integration
 
 * Retrofit
