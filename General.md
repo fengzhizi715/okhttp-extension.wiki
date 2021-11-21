@@ -2,7 +2,7 @@
 
 ## Basic
 
-无需额外配置 OkHttp 即可直接使用，仅限于 Get 请求。
+无需任何配置即可直接使用，仅限于 Get 请求。
 
 ```kotlin
     "https://baidu.com".httpGet().use {
@@ -10,7 +10,7 @@
     }
 ```
 
-或者需要依赖协程
+或者需要依赖协程，也仅限于 Get 请求。
 
 ```kotlin
    "https://baidu.com".asyncGet()
