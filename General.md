@@ -120,4 +120,14 @@ val httpClientWithAOP by lazy {
 
 因为在创建 request 之前，会处理所有的 RequestProcessor；在响应 response 之前，也会用内部的 ResponseProcessingInterceptor 拦截器来处理 ResponseProcessor。
 
-> 我们可以多次创建 addRequestProcessor() 、addResponseProcessor() 方法。
+RequestProcessor、ResponseProcessor 分别可以认为是 request、response 的拦截器。
+
+```kotlin
+// a request interceptor
+typealias RequestProcessor = (HttpClient, Request.Builder) -> Request.Builder
+
+// a response interceptor
+typealias ResponseProcessor = (Response) -> Unit
+```
+
+> 我们可以多次调用 addRequestProcessor() 、addResponseProcessor() 方法。
