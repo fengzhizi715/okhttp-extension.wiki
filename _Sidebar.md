@@ -42,6 +42,7 @@
 
 * [Reconnect](https://github.com/fengzhizi715/okhttp-extension/wiki/WebSocket#reconnect)
 * [onConnectStatusChangeListener](https://github.com/fengzhizi715/okhttp-extension/wiki/WebSocket#onconnectstatuschangelistener)
+* Stomp
 
 ## Reactive
 
@@ -50,8 +51,11 @@
 
 ## Resilience4j
 
-* CircuitBreak
-* TimeLimite
+* CircuitBreaker
+* TimeLimiter
+* RateLimiter
+* Retry
+* Bulkhead
 
 ## Integration
 
