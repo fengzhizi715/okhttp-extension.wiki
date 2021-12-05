@@ -28,9 +28,9 @@
 * [TraceIdInterceptor](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors#traceidinterceptor)
 * [OAuth2Interceptor](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors#oauth2interceptor)
 * [JWTInterceptor](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors#jwtinterceptor)
-* [LoggingInterceptor](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors#logginginterceptor)
 * RetryInterceptor
 * StaleIfErrorInterceptor
+* [LoggingInterceptor](https://github.com/fengzhizi715/okhttp-extension/wiki/Interceptors#logginginterceptor)
 
 
 ## [Coroutines](https://github.com/fengzhizi715/okhttp-extension/wiki/Coroutines)
