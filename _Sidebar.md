@@ -7,9 +7,8 @@
 
 * [Basic](https://github.com/fengzhizi715/okhttp-extension/wiki/General#basic)
 * [Config](https://github.com/fengzhizi715/okhttp-extension/wiki/General#config)
-* [AOP](https://github.com/fengzhizi715/okhttp-extension/wiki/General#aop)
 
-## [Advance]
+## Advance
 * [AOP](https://github.com/fengzhizi715/okhttp-extension/wiki/General#aop)
 
 ## [DSL](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL)
