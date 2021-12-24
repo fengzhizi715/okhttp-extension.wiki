@@ -11,6 +11,7 @@
 ## [Advance](https://github.com/fengzhizi715/okhttp-extension/wiki/Advance)
 * [AOP](https://github.com/fengzhizi715/okhttp-extension/wiki/Advance#aop)
 * Upload
+* Download
 * Pre-Connection
 
 ## [DSL](https://github.com/fengzhizi715/okhttp-extension/wiki/DSL)
