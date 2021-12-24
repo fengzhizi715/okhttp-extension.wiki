@@ -40,3 +40,7 @@ typealias ResponseProcessor = (Response) -> Unit
 ```
 
 > 我们可以多次调用 addRequestProcessor() 、addResponseProcessor() 方法。
+
+## Upload
+
+## Pre-Connection
