@@ -43,4 +43,6 @@ typealias ResponseProcessor = (Response) -> Unit
 
 ## Upload
 
+## Download
+
 ## Pre-Connection
